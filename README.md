@@ -1,10 +1,10 @@
 <div align="center">
 
-# Hi, I'm Lambert Mondo 👋
+# Hi, I'm Lambert MONDO
 
-### Product Engineer · Full-Stack & AI Systems · Building CamerInd
+### Full-Stack Software Developer · AI systems builder · Building CamerInd
 
-> *Useful before impressive. Reliable before clever. Human value before AI spectacle.*
+ *Making things useful before being impressive.*
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-252525?style=for-the-badge&logo=vercel&logoColor=white)](https://ikolam.ikouni.site/portfolio.html)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/LambertMondo)
